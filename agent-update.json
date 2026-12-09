@@ -1,11 +1,11 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "url": "https://raw.githubusercontent.com/tvbox360123-bot/active/main/NHT-Agent.apk",
-  "size": 78711,
-  "sha256": "76c555114185c05044d4ffe12340e73f49bbe0108b357282e4dcf8dcda6f2d72",
-  "notes": "Man hinh: ma 6 so co, ONLINE xanh / OFFLINE do + nhap nhay khi mat ket noi",
+  "versionCode": 24,
+  "versionName": "2.4",
+  "url": "https://github.com/tvbox360123-bot/active/releases/download/v1.0/NHT-Agent.apk",
+  "size": 271223,
+  "sha256": "78ec22f4c41bb40dc62e70b98cb1ac2e07be3fbb2557f2c47eabd9afb60de040",
+  "notes": "Man hinh chi con dong: HO TRO CAP NHAT UNG DUNG VA SUA LOI TU XA",
   "force": false,
   "apk": "NHT-Agent.apk",
-  "publishedAt": "2026-12-09 09:30:18"
+  "publishedAt": "2026-12-09 11:14:44"
 }
