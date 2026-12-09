@@ -1,0 +1,86 @@
+{
+  "title": "KHO UNG DUNG TV BOX",
+  "version": 1,
+  "page": "https://github.com/tvbox360123-bot/active/releases/tag/v1.0",
+  "hint": "Tai file .apk len Release v1.0, ten file phai giong het phan cuoi cua url",
+  "apps": [
+    {
+      "name": "NHT-Agent",
+      "pkg": "com.tvbox.tunnel",
+      "ver": "2.6",
+      "code": 26,
+      "url": "https://github.com/tvbox360123-bot/active/releases/download/v1.0/NHT-Agent.apk",
+      "note": "Agent ket noi ve QuanLyBox (cong 7000). Cai dat truoc tien."
+    },
+    {
+      "name": "YouTube TV",
+      "pkg": "com.google.android.youtube.tv",
+      "ver": "4.10.10",
+      "url": "https://github.com/tvbox360123-bot/active/releases/download/v1.0/youtube-tv.apk",
+      "note": "YouTube ban cho Android TV."
+    },
+    {
+      "name": "SmartTube",
+      "pkg": "com.liskovsoft.smarttubetv.beta",
+      "ver": "25.10",
+      "url": "https://github.com/tvbox360123-bot/active/releases/download/v1.0/smarttube.apk",
+      "note": "YouTube khong quang cao, co SponsorBlock."
+    },
+    {
+      "name": "Netflix",
+      "pkg": "com.netflix.ninja",
+      "ver": "9.5.0",
+      "url": "https://github.com/tvbox360123-bot/active/releases/download/v1.0/netflix.apk",
+      "note": "Ban TV. May khong co chung nhan Netflix se khong phat HD."
+    },
+    {
+      "name": "Kodi",
+      "pkg": "org.xbmc.kodi",
+      "ver": "21.2",
+      "url": "https://github.com/tvbox360123-bot/active/releases/download/v1.0/kodi.apk",
+      "note": "Trinh phat media tong hop, doc duoc o cung mang / NAS."
+    },
+    {
+      "name": "VLC",
+      "pkg": "org.videolan.vlc",
+      "ver": "3.6.0",
+      "url": "https://github.com/tvbox360123-bot/active/releases/download/v1.0/vlc.apk",
+      "note": "Phat hau het dinh dang video, phu de roi."
+    },
+    {
+      "name": "MX Player",
+      "pkg": "com.mxtech.videoplayer.ad",
+      "ver": "1.86.0",
+      "url": "https://github.com/tvbox360123-bot/active/releases/download/v1.0/mxplayer.apk",
+      "note": "Trinh phat nhe, phu de tot."
+    },
+    {
+      "name": "TiviMate",
+      "pkg": "ar.tvplayer.tv",
+      "ver": "5.1.6",
+      "url": "https://github.com/tvbox360123-bot/active/releases/download/v1.0/tivimate.apk",
+      "note": "Xem IPTV (danh sach M3U / Xtream)."
+    },
+    {
+      "name": "Plex",
+      "pkg": "com.plexapp.android",
+      "ver": "10.27",
+      "url": "https://github.com/tvbox360123-bot/active/releases/download/v1.0/plex.apk",
+      "note": "Xem thu vien phim tu may chu Plex."
+    },
+    {
+      "name": "X-plore",
+      "pkg": "com.lonelycatgames.Xplore",
+      "ver": "4.40",
+      "url": "https://github.com/tvbox360123-bot/active/releases/download/v1.0/xplore.apk",
+      "note": "Quan ly file, chep APK tu USB / LAN."
+    },
+    {
+      "name": "Spotify",
+      "pkg": "com.spotify.music",
+      "ver": "9.0",
+      "url": "https://github.com/tvbox360123-bot/active/releases/download/v1.0/spotify.apk",
+      "note": "Nghe nhac."
+    }
+  ]
+}
