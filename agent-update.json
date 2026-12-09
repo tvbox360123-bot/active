@@ -1,11 +1,11 @@
 {
-  "versionCode": 24,
-  "versionName": "2.4",
+  "versionCode": 26,
+  "versionName": "2.6",
   "url": "https://github.com/tvbox360123-bot/active/releases/download/v1.0/NHT-Agent.apk",
-  "size": 271223,
-  "sha256": "78ec22f4c41bb40dc62e70b98cb1ac2e07be3fbb2557f2c47eabd9afb60de040",
-  "notes": "Man hinh chi con dong: HO TRO CAP NHAT UNG DUNG VA SUA LOI TU XA",
+  "size": 275319,
+  "sha256": "09c880320894c3eee299cdd2c31266c976952f70948e01664a12d04a26c12c44",
+  "notes": "Bang PC hien them phien ban ATV va ro.build.display.id",
   "force": false,
   "apk": "NHT-Agent.apk",
-  "publishedAt": "2026-12-09 11:14:44"
+  "publishedAt": "2026-12-09 13:59:23"
 }
