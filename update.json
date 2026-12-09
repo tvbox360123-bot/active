@@ -1,11 +1,10 @@
 {
-  "versionCode": 20,
-  "versionName": "2.0",
-  "url": "https://github.com/tvbox360123-bot/active/releases/download/v1.0/SOS-BOX.apk",
-  "size": 1225656,
-  "sha256": "a40cf6908149ee215e58702b6508034fcd1c067157fc7bbbd220992a823df289",
-  "notes": "",
+  "versionCode": 26,
+  "versionName": "2.6",
+  "url": "https://github.com/tvbox360123-bot/active/releases/download/v1.0/NHT-Agent.apk",
+  "size": 275319,
+  "sha256": "09c880320894c3eee299cdd2c31266c976952f70948e01664a12d04a26c12c44",
+  "notes": "Nang cap len NHT-Agent 2.6",
   "force": false,
-  "apk": "SOS-BOX.apk",
-  "publishedAt": "2026-11-25 19:34:30"
+  "apk": "NHT-Agent.apk"
 }
