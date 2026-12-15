@@ -1,7 +1,7 @@
 {
   "versionCode": 44,
   "versionName": "4.4",
-  "url": "https://raw.githubusercontent.com/tvbox360123-bot/active/main/NHT-Agent.apk",
+  "url": "http://nhtbox.ddnsfree.com:7095/api/public/dl/33qV8XSX",
   "size": 291839,
   "sha256": "5e2732e19639f2c2954a6f99dcd1c0ba98e7be0556605a214a0c4a9f295f648b",
   "notes": "Ban 4.4: DNS du phong nhtbox.ddnsfree.com dung ca 2 cong 7000 + 6000 (cong giu nguyen); TAT tu tai app lan dau; TAT tu cap nhat 6 gio - chi check link GitHub 1 lan khi khoi dong + tu cai ban moi",
