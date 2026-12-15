@@ -23,7 +23,7 @@ https://github.com/tvbox360123-bot/active/releases/download/v1.0/com.dinhlap.dls
 https://github.com/tvbox360123-bot/active/releases/download/v1.0/com.linor.vn.getout.apk
 https://github.com/tvbox360123-bot/active/releases/download/v1.0/HDPlayStore.apk
 https://github.com/tvbox360123-bot/active/releases/download/v1.0/KARABOX3_64_9.apk
-https://github.com/tvbox360123-bot/active/releases/download/v1.0/MK.PLAYER.KARAOKEv2.apk
+http://192.168.1.140:8095/api/public/dl/By6Z8Ojz
 https://github.com/tvbox360123-bot/active/releases/download/v1.0/SportzX_3.2v.apk
 https://github.com/tvbox360123-bot/active/releases/download/v1.0/VietPlayTV_2.5.apk
 https://github.com/tvbox360123-bot/active/releases/download/v1.0/com.chophim.tv.apk
