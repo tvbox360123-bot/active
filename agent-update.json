@@ -1,11 +1,11 @@
 {
-  "versionCode": 48,
-  "versionName": "4.8",
-  "url": "http://nhtbox.ddnsfree.com:7095/api/public/dl/nHujFbAY",
-  "size": 295935,
-  "sha256": "8cbba7efff84f46412ccf9f87590ec4de832a8af5984e850afc0f4948d6d78b9",
-  "notes": " ok",
+  "versionCode": 332,
+  "versionName": "3.3.2",
+  "url": "https://github.com/tvbox360123-bot/active/releases/download/v1.0/NHT-Agent-3.3.2.apk",
+  "size": 283493,
+  "sha256": "0263bbae7dabcd699fa8e1d4bd29b187753428c9495b680328778935934aa3ee",
+  "notes": "Ban test chuc nang tu cap nhat (3.3.1)",
   "force": false,
   "apk": "NHT-Agent.apk",
-  "publishedAt": "2026-12-15 13:53:19"
+  "publishedAt": "2026-12-15 16:31:35"
 }
