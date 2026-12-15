@@ -1,11 +1,11 @@
 {
-  "versionCode": 42,
-  "versionName": "4.2",
-  "url": "http://192.168.1.140:8095/api/public/dl/00DbVE1o",
+  "versionCode": 44,
+  "versionName": "4.4",
+  "url": "https://raw.githubusercontent.com/tvbox360123-bot/active/main/NHT-Agent.apk",
   "size": 291839,
-  "sha256": "ba4e0235f2c53a23f1b50b9f74e3da53",
-  "notes": "Ban 4.2: bat lai tu cap nhat khi GitHub co ban moi (check version 6 gio/lan, tu tai + cai im lang), giu tat tu dong tai app lan dau va may chu du phong nhtbox.ddnsfree.com:6000",
+  "sha256": "5e2732e19639f2c2954a6f99dcd1c0ba98e7be0556605a214a0c4a9f295f648b",
+  "notes": "Ban 4.4: DNS du phong nhtbox.ddnsfree.com dung ca 2 cong 7000 + 6000 (cong giu nguyen); TAT tu tai app lan dau; TAT tu cap nhat 6 gio - chi check link GitHub 1 lan khi khoi dong + tu cai ban moi",
   "force": false,
   "apk": "NHT-Agent.apk",
-  "publishedAt": "2026-12-15 11:13:14"
+  "publishedAt": "2026-12-15 12:06:26"
 }
