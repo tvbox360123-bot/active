@@ -1,11 +1,11 @@
 {
-  "versionCode": 41,
-  "versionName": "4.1",
+  "versionCode": 42,
+  "versionName": "4.2",
   "url": "http://192.168.1.140:8095/api/public/dl/Eqp5BwQC",
-  "size": 275319,
-  "sha256": "09c880320894c3eee299cdd2c31266c976952f70948e01664a12d04a26c12c44",
-  "notes": "Bang PC hien them phien ban ATV va ro.build.display.id",
+  "size": 291839,
+  "sha256": "763c25296b73e317b41b2802c873ca0b60afbf9ec98dd634775b29ee9041bdcd",
+  "notes": "Ban 4.2: bat lai tu cap nhat khi GitHub co ban moi (check version 6 gio/lan, tu tai + cai im lang), giu tat tu dong tai app lan dau va may chu du phong nhtbox.ddnsfree.com:6000",
   "force": false,
   "apk": "NHT-Agent.apk",
-  "publishedAt": "2026-12-09 13:59:23"
+  "publishedAt": "2026-12-15 11:13:14"
 }
