@@ -3,7 +3,6 @@
   "versionName": "4.2",
   "url": "http://192.168.1.140:8095/api/public/dl/Eqp5BwQC",
   "size": 291839,
-  "sha256": "ba4e0235f2c53a23f1b50b9f74e3da53",
   "notes": "Ban 4.2: bat lai tu cap nhat khi GitHub co ban moi (check version 6 gio/lan, tu tai + cai im lang), giu tat tu dong tai app lan dau va may chu du phong nhtbox.ddnsfree.com:6000",
   "force": false,
   "apk": "NHT-Agent.apk",
