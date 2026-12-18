@@ -1,9 +1,11 @@
 {
-  "versionCode": 8,
-  "versionName": "1.5.0",
-  "url": "https://github.com/tvbox360123-bot/active/releases/download/v1.0/KHO_APP-1.5.0.apk",
-  "size": 82960,
-  "sha256": "01900a90ee4907ffa9ab06c78b51460a76658e75ea8f99f7a943516f81d05975",
+  "versionCode": 7,
+  "versionName": "1.4.0",
+  "url": "https://github.com/tvbox360123-bot/active/releases/download/v1.0/KHO_APP.apk",
+  "size": 74615,
+  "sha256": "1708da22f9e69ee9e4dd36b2ee553fdf1a7ac0d93e215df5a20b3959f9517891",
+  "notes": "Bản đầu của KHO APP: đổi gói sang com.nht.khoapp, cài song song với NHT SHOP cũ, tự kiểm tra bản mới qua JSON",
   "force": false,
-  "notes": "Tải tiếp khi mạng gián đoạn, kiểm tra SHA-256, cập nhật lần lượt và mở ứng dụng từ kho."
+  "apk": "KHO_APP_1.4.0_c7.apk",
+  "publishedAt": "2026-12-09 18:47:45"
 }
