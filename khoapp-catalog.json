@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "releaseTag": "v1.0",
+  "apps": [
+    {
+      "fileName": "AMAZING.apk",
+      "packageName": "vn.hkara.tv",
+      "versionCode": 34,
+      "versionName": "0.1.34-tv",
+      "url": "https://github.com/tvbox360123-bot/active/releases/download/v1.0/AMAZING.apk",
+      "size": 24851259,
+      "sha256": "378612c67c06a0b950f556a9842ccc4ac726d00cde0f092c710964c44b6e5c86",
+      "updatedAt": "2026-10-25T09:13:40Z"
+    },
+    {
+      "fileName": "AniBox_v2.9.6.3.apk",
+      "packageName": "com.anibox.tv",
+      "versionCode": 22,
+      "versionName": "2.9.6.3",
+      "url": "https://github.com/tvbox360123-bot/active/releases/download/v1.0/AniBox_v2.9.6.3.apk",
+      "size": 34495890,
+      "sha256": "6ec6296e3b59cb88c6a242a9b67a03cf3592f77b3b05c426833f7ca394c2a911",
+      "updatedAt": "2026-12-02T04:51:13Z"
+    },
+    {
+      "fileName": "AXEM_TIVI1.0.1.apk",
+      "packageName": "com.haothu.huuthaotv",
+      "versionCode": 1,
+      "versionName": "1.0.1",
+      "url": "https://github.com/tvbox360123-bot/active/releases/download/v1.0/AXEM_TIVI1.0.1.apk",
+      "size": 24629875,
+      "sha256": "89aa03c45bcd63cdeab6722aba1f3b8570ac19d0bafe35187700d53f5095ca1c",
+      "updatedAt": "2026-10-18T02:48:50Z"
+    },
+    {
+      "fileName": "bluetooth.apk",
+      "packageName": "com.zdworksinc.bluetoothtvscanner",
+      "versionCode": 5,
+      "versionName": "3.6",
+      "url": "https://github.com/tvbox360123-bot/active/releases/download/v1.0/bluetooth.apk",
+      "size": 3072506,
+      "sha256": "5128218a49949901cf23588cb177f575a606f555eb7c89e1051c796815a45e5d",
+      "updatedAt": "2026-11-04T10:27:06Z"
+    },
+    {
+      "fileName": "com.dinhlap.dlstore.apk",
+      "packageName": "com.dinhlap.dlstore",
+      "versionCode": 42,
+      "versionName": "16.0.5",
+      "url": "https://github.com/tvbox360123-bot/active/releases/download/v1.0/com.dinhlap.dlstore.apk",
+      "size": 5544364,
+      "sha256": "3188619233270d1f3508a69b73bad11b5563807ebfac7dd3fb761a2e8ccd3ac3",
+      "updatedAt": "2026-12-08T05:42:58Z"
+    },
+    {
+      "fileName": "com.google.android.youtube.tv.apk",
+      "packageName": "com.google.android.youtube.tv",
+      "versionCode": 1,
+      "versionName": "0",
+      "url": "https://github.com/tvbox360123-bot/active/releases/download/v1.0/com.google.android.youtube.tv.apk",
+      "size": 38775137,
+      "sha256": "8f8c74d1cdd4cbddb9d67a8fc8a0fa804945d34f876428e7bb07b71b6d80f5bd",
+      "updatedAt": "2026-12-08T05:44:30Z"
+    },
+    {
+      "fileName": "com.linor.vn.getout.apk",
+      "packageName": "com.linor.vn.getout",
+      "versionCode": 14,
+      "versionName": "VIP+F",
+      "url": "https://github.com/tvbox360123-bot/active/releases/download/v1.0/com.linor.vn.getout.apk",
+      "size": 15697383,
+      "sha256": "dac01fe384de3c0a37c33750261f6be16981f98d59bb582cf2e17cdde0398d5d",
+      "updatedAt": "2026-11-17T03:56:08Z"
+    },
+    {
+      "fileName": "HDPlayStore.apk",
+      "packageName": "net.itvplus.appstore",
+      "versionCode": 45,
+      "versionName": "3.1.5",
+      "url": "https://github.com/tvbox360123-bot/active/releases/download/v1.0/HDPlayStore.apk",
+      "size": 2456138,
+      "sha256": "88062778fbccedc37a2a01e3652bd7f865fb1c2c4df384c26813ddf18ec0f06d",
+      "updatedAt": "2026-07-21T08:19:58Z"
+    },
+    {
+      "fileName": "KARABOX3_64_9.apk",
+      "packageName": "com.smartkaraoke.playerpro",
+      "versionCode": 427,
+      "versionName": "3.64",
+      "url": "https://github.com/tvbox360123-bot/active/releases/download/v1.0/KARABOX3_64_9.apk",
+      "size": 12730272,
+      "sha256": "bb32a76c771b3e1e831478d740437c6440c362a3687aa7fec5481b8892109b23",
+      "updatedAt": "2026-10-24T02:21:02Z"
+    },
+    {
+      "fileName": "mk-2.6_MOD_VinhVien_v2.apk",
+      "packageName": "com.khoi.karaokeapp",
+      "versionCode": 60,
+      "versionName": "2.5.6.03",
+      "url": "https://github.com/tvbox360123-bot/active/releases/download/v1.0/mk-2.6_MOD_VinhVien_v2.apk",
+      "size": 49632306,
+      "sha256": "9abe12cc7c68339bb236b3d9fe82ca3a5989501a5244d3898fb5179cd65b6d65",
+      "updatedAt": "2026-12-15T00:21:01Z"
+    },
+    {
+      "fileName": "NHT-Agent-3.3.4.apk",
+      "packageName": "com.tvbox.tunnel",
+      "versionCode": 334,
+      "versionName": "3.3.4",
+      "url": "https://github.com/tvbox360123-bot/active/releases/download/v1.0/NHT-Agent-3.3.4.apk",
+      "size": 283545,
+      "sha256": "b052514356e47f95fdeb7843a828f87db9650176e83c0881aa64f717a15257ee",
+      "updatedAt": "2026-12-16T05:22:33Z"
+    },
+    {
+      "fileName": "SportzX_3.2v.apk",
+      "packageName": "com.sportzx.live",
+      "versionCode": 18,
+      "versionName": "3.2",
+      "url": "https://github.com/tvbox360123-bot/active/releases/download/v1.0/SportzX_3.2v.apk",
+      "size": 20880190,
+      "sha256": "95222ab63c05846d41dcfb2b0fe799131d233360e4d122d3a07919206931a78b",
+      "updatedAt": "2026-08-01T02:57:00Z"
+    },
+    {
+      "fileName": "VietPlayTV_2.5.apk",
+      "packageName": "com.nghenhin24h.vietplaytv",
+      "versionCode": 16,
+      "versionName": "2.5",
+      "url": "https://github.com/tvbox360123-bot/active/releases/download/v1.0/VietPlayTV_2.5.apk",
+      "size": 15478546,
+      "sha256": "f5d4f40226be9ace9e06189304d7c8b10e509e799afa1d993875916e2fc18ddd",
+      "updatedAt": "2026-07-11T01:21:33Z"
+    }
+  ]
+}
